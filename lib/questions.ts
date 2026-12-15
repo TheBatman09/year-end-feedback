@@ -24,24 +24,34 @@ export const YES_NO: Option[] = [
   { value: "Non", label: "Non", mood: "sad", color: "#d9843f" },
 ];
 
+export const FREQUENCY: Option[] = [
+  { value: "Rarement", label: "Rarement", mood: "angry", color: "#d9535c" },
+  { value: "De temps en temps", label: "De temps en temps", mood: "sad", color: "#d9843f" },
+  { value: "Souvent", label: "Souvent", mood: "smile", color: "#3a43b5" },
+  { value: "Je le vois plus que mes gosses", label: "Je le vois plus que mes gosses", mood: "laugh", color: "#4fb58f" },
+];
+
 // ✏️ Modifiez ce fichier pour personnaliser les questions.
 export const survey: Survey = {
-  title: "MON FEEDBACK DE FIN D'ANNÉE 2026",
+  title: "MON FEEDBACK SUR BATMAN - FIN D'ANNÉE 2026",
   banner:
     "Tu peux sauvegarder tes réponses en brouillon via le bouton « Enregistrer comme brouillon » et les envoyer quand tu le souhaites.",
   sections: [
     {
-      title: "Mon année en un coup d'œil",
+      title: "Ma collaboration avec Batman",
       questions: [
-        { id: "q1", text: "Je suis fier de ce que j'ai accompli cette année.", type: "scale", options: FOUR_POINTS, comment: true },
-        { id: "q2", text: "J'ai eu l'opportunité d'apprendre et de progresser.", type: "scale", options: FOUR_POINTS, comment: true },
+        { id: "q1", text: "Je travaille avec Batman", type: "scale", options: FREQUENCY, comment: true },
+        { id: "q2", text: "Je suis satisfait de ma collaboration avec Batman.", type: "scale", options: FOUR_POINTS, comment: true },
+        { id: "q3", text: "Quand j'ai un problème je peux le confier à Batman et me reposer, l'esprit tranquille 🏝️", type: "scale", options: FOUR_POINTS, comment: true },
+        { id: "q4", text: "Batman contribue à me faire grandir.", type: "scale", options: FOUR_POINTS, comment: true },
+        { id: "q5", text: "Je recommande Batman à mes collègues.", type: "scale", options: FOUR_POINTS, comment: true },
       ],
     },
     {
-      title: "Mon équipe et ma collaboration",
+      title: "Mon avis libre",
       questions: [
-        { id: "q3", text: "J'ai reçu du feedback régulier de mon manager.", type: "scale", options: YES_NO, comment: true },
-        { id: "q4", text: "Mes objectifs pour l'an prochain", type: "text" },
+        { id: "q6", text: "Quel est le point faible de Batman ?", type: "text" },
+        { id: "q7", text: "Quel est le point fort de Batman ?", type: "text" },
       ],
     },
   ],
