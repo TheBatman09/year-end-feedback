@@ -33,7 +33,7 @@ export const FREQUENCY: Option[] = [
 
 // ✏️ Modifiez ce fichier pour personnaliser les questions.
 export const survey: Survey = {
-  title: "MON FEEDBACK SUR BATMAN - FIN D'ANNÉE 2026",
+  title: "BATFEEDBACK 2026",
   banner:
     "Tu peux sauvegarder tes réponses en brouillon via le bouton « Enregistrer comme brouillon » et les envoyer quand tu le souhaites.",
   sections: [
